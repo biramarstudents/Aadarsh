@@ -1,0 +1,100 @@
+h1{
+    color:black;
+    background-color: beige;
+    font:100;
+    font-style: italic;
+}
+p{
+    color:brown;
+    font: 100;
+    font-style: normal;
+}
+head{
+    background-color: chartreuse;
+}
+boby{
+    background-color: chartreuse;
+}
+h2{
+    font:larger;
+    font-size:50;
+}
+h3{
+    font:50
+}
+h5{
+    font:50;
+
+}
+h4{
+    font: 50;
+
+}
+h6{
+    font:50;
+
+}
+div{
+    font:50p;
+
+}
+div{
+    font:50;
+
+}
+h1{
+    background-color:green;
+font-style: italic;
+}
+
+#ram{
+
+}
+h3{
+    background-color: red;
+    width:40%;
+
+}
+h2{
+    background-color:rgb(140, 219, 36);
+
+}
+div{
+    width: 40%;
+    height:20%;
+}
+#ram{
+    width: 100;
+    background-color: aqua; 
+}
+.one{
+color:aqua  ;
+font-weight:900;
+}
+h1{
+    font: 900px;
+    width: 19px;
+    text-align: cente;
+    background-color: chartreuse;
+    text-color:red;
+    width:40%;
+
+
+}
+{
+text-align:center;
+background-color:red;
+width:20%;
+ 
+}
+p{
+    font-size: larger;
+
+}
+h2{
+    width: 65;
+    text-align: center;
+} 
+div p{
+    font-size: larger;
+}
